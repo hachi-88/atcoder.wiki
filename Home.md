@@ -1,20 +1,33 @@
 ## C++チートシート
 
-* [文字列並べ替え・大小比較](https://github.com/hachi-88/atcoder/blob/master/abc/082/abc082b.cpp)
+### [文字列並べ替え・大小比較](https://github.com/hachi-88/atcoder/blob/master/abc/082/abc082b.cpp)
 
-* [構造体ソート／比較関数](https://github.com/hachi-88/atcoder/blob/master/abc/113/abc113c.cpp)
+### [構造体ソート／比較関数](https://github.com/hachi-88/atcoder/blob/master/abc/113/abc113c.cpp)
 ```
 sort(c, c + m, [](city a, city b){ return a.i < b.i; });
 ```
 
-* 配列の降順ソート
+-  https://minus9d.hatenablog.com/entry/20130501/1367415668
+```
+struct data_t {
+    int num;
+    string str;
+
+    // 最後のconstを忘れると"instantiated from here"というエラーが出てコンパイルできないので注意
+    bool operator<( const data_t& right ) const {
+        return num == right.num ? str < right.str : num < right.num;
+    }
+};
+```
+
+### 配列の降順ソート
 ```
 sort(a, a + N, greater<int>());
 ```
 
-* [setw/setfill](https://github.com/hachi-88/atcoder/blob/master/abc/113/abc113c.cpp)
+### [setw/setfill](https://github.com/hachi-88/atcoder/blob/master/abc/113/abc113c.cpp)
 ```
 cout << setw(6) << setfill('0') << c[i].p;
 ```
 
-* [struct](https://github.com/hachi-88/atcoder/blob/master/abc/113/abc113c.cpp)
+### [struct](https://github.com/hachi-88/atcoder/blob/master/abc/113/abc113c.cpp)
