@@ -31,3 +31,13 @@ cout << setw(6) << setfill('0') << c[i].p;
 ```
 
 ### [struct](https://github.com/hachi-88/atcoder/blob/master/abc/113/abc113c.cpp)
+
+### [map](https://github.com/hachi-88/atcoder/blob/master/abc/091/abc091b.cpp)
+```
+    unordered_map<string, int> cards;
+
+    for (auto card : cards) {
+        max = std::max(max, card.second);
+    }
+
+```
