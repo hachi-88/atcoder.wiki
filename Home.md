@@ -1,4 +1,28 @@
 ## C++チートシート
+### 最小公倍数
+```
+a * b / gcd(a, b)
+```
+
+### 最大公約数
+```
+long gcd(long a, long b)
+{
+    if(a < b) {
+        swap(a, b);
+    }
+
+    long r = a % b;
+    while(r != 0) {
+        a = b;
+        b = r;
+        r = a % b;
+    }
+
+    return b;
+}
+```
+
 
 ### [文字列並べ替え・大小比較](https://github.com/hachi-88/atcoder/blob/master/abc/082/abc082b.cpp)
 
